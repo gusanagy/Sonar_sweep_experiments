@@ -1,9 +1,0 @@
-[submodule "SonarSweep_dataset"]
-	path = SonarSweep_dataset
-	url = https://github.com/LingpengChen/SonarSweep_dataset.git
-[submodule "sonar_map"]
-	path = sonar_map
-	url = https://github.com/LingpengChen/sonar_map.git
-[submodule "sonar_cam_stereo"]
-	path = sonar_cam_stereo
-	url = https://github.com/LingpengChen/sonar_cam_stereo.git

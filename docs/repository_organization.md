@@ -181,7 +181,6 @@ Current recommendation:
 
 ## Practical Notes
 
-- Each top-level component currently contains its own Git history.
-- This means the workspace behaves more like a bundle of related repositories than a single monorepo.
+- The repository root is intended to track the full contents of `SonarSweep_dataset`, `sonar_map`, and `sonar_cam_stereo` directly.
 - Several training scripts use hardcoded absolute paths and should be reviewed before reproducing experiments on a new machine.
 - The repository already contains checkpoints and logs, so any future publication step should be deliberate about what is source code versus generated artifact.
